@@ -1,4 +1,4 @@
-// cli.matrix — Global CLI executable for the Spid3r ffmpeg package
+// cli.mt — Global CLI executable for the Spid3r ffmpeg package
 // (`spkg tool install ffmpeg` -> `sffmpeg`).
 //
 // Every command accepts --json for machine-readable output. `sffmpeg run`

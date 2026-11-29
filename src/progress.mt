@@ -1,4 +1,4 @@
-// progress.matrix — Live progress tracking for managed ffmpeg runs.
+// progress.mt — Live progress tracking for managed ffmpeg runs.
 //
 // The managed engine (core.run) already parses `-progress pipe:1` blocks;
 // this module enriches those raw maps with numeric time, percent, speed,

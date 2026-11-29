@@ -1,4 +1,4 @@
-// hello.matrix — verify the toolchain and print media info.
+// hello.mt — verify the toolchain and print media info.
 // Run after `spkg install ffmpeg` inside a spid3r project.
 import "ffmpeg/lib" as ff;
 

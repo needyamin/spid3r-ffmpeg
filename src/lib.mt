@@ -1,11 +1,11 @@
-// lib.matrix — Public entry module for the Spid3r ffmpeg package.
+// lib.mt — Public entry module for the Spid3r ffmpeg package.
 //
 // This facade re-exports the whole operational API so a single import
 // gives you everything:
 //
 //   import "ffmpeg/lib" as ff;
 //
-// Low-level string builders (src/filters.matrix) are imported directly
+// Low-level string builders (src/filters.mt) are imported directly
 // when composing raw filter graphs:
 //
 //   import "ffmpeg/filters" as filters;

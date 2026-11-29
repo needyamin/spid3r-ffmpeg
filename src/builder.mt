@@ -1,4 +1,4 @@
-// builder.matrix — Fluent, full-surface command builder for ffmpeg.
+// builder.mt — Fluent, full-surface command builder for ffmpeg.
 //
 // FfmpegCmd mirrors ffmpeg's argument model:
 //   * options given before `input(path)` are applied to that input

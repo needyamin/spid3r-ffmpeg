@@ -1,4 +1,4 @@
-// subs.matrix — Subtitle handling: list, extract, convert, burn in.
+// subs.mt — Subtitle handling: list, extract, convert, burn in.
 
 import "core" as core;
 import "builder" as builder;

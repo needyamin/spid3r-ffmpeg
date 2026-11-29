@@ -1,4 +1,4 @@
-// probe.matrix — deep media introspection with ffprobe JSON.
+// probe.mt — deep media introspection with ffprobe JSON.
 import "ffmpeg/lib" as ff;
 
 fn main() {

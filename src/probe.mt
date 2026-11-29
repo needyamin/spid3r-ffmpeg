@@ -1,4 +1,4 @@
-// probe.matrix — ffprobe wrapper: complete media introspection via JSON.
+// probe.mt — ffprobe wrapper: complete media introspection via JSON.
 //
 // High-level getters (duration, resolution, codecs, fps, tags, ...) build on
 // media_info(); probe_raw() passes arbitrary arguments straight to ffprobe.

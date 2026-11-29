@@ -1,4 +1,4 @@
-// tasks.matrix — High-level, one-call media operations.
+// tasks.mt — High-level, one-call media operations.
 //
 // Every function returns ok(map)/err(string). Successful maps carry at
 // least: output, ok, code, stderr, command, duration_ms, progress.

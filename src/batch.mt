@@ -1,4 +1,4 @@
-// batch.matrix — Directory-scale processing with parallel workers.
+// batch.mt — Directory-scale processing with parallel workers.
 //
 // File lists are chunked round-robin across spid3r `spawn` tasks; each
 // worker runs ffmpeg through the normal engine and reports exactly one

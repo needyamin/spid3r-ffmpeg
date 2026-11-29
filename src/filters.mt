@@ -1,4 +1,4 @@
-// filters.matrix — ffmpeg filter-graph string builders.
+// filters.mt — ffmpeg filter-graph string builders.
 //
 // Every function returns a filter string suitable for -vf / -af / inside a
 // -filter_complex graph. Chain them with join() / vf_chain() / af_chain().

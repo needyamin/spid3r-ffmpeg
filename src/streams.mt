@@ -1,4 +1,4 @@
-// streams.matrix — Network streaming: RTMP/RTSP/SRT/UDP push & pull,
+// streams.mt — Network streaming: RTMP/RTSP/SRT/UDP push & pull,
 // HLS/DASH packaging, live recording.
 
 import "core" as core;

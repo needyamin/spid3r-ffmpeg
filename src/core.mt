@@ -1,4 +1,4 @@
-// core.matrix — FFmpeg binary discovery, execution engine and shared helpers.
+// core.mt — FFmpeg binary discovery, execution engine and shared helpers.
 //
 // Every module in this package funnels process execution through here so that
 // binary resolution (env overrides -> PATH -> where/which) and result shapes

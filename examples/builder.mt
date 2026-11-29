@@ -1,4 +1,4 @@
-// builder.matrix — full control with the fluent FfmpegCmd builder.
+// builder.mt — full control with the fluent FfmpegCmd builder.
 // Options attach to the next input/output; raw() accepts any flag verbatim.
 import "ffmpeg/lib" as ff;
 

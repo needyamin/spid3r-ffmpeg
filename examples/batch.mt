@@ -1,4 +1,4 @@
-// batch.matrix — parallel directory conversion with per-file results.
+// batch.mt — parallel directory conversion with per-file results.
 import "ffmpeg/lib" as ff;
 
 fn main() {

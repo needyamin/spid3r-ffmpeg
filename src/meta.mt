@@ -1,4 +1,4 @@
-// meta.matrix — Metadata tags and chapter access.
+// meta.mt — Metadata tags and chapter access.
 
 import "core" as core;
 import "builder" as builder;

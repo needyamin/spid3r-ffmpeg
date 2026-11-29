@@ -1,4 +1,4 @@
-// convert.matrix — the everyday pipeline: inspect, convert, trim, gif, thumbnail.
+// convert.mt — the everyday pipeline: inspect, convert, trim, gif, thumbnail.
 import "ffmpeg/lib" as ff;
 
 fn main() {

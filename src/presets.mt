@@ -1,4 +1,4 @@
-// presets.matrix — Named codec/quality presets and hardware encoder helpers.
+// presets.mt — Named codec/quality presets and hardware encoder helpers.
 //
 // Preset functions return raw argv token lists that feed straight into
 // builder.raw_argv() (or tasks via the "preset" option).

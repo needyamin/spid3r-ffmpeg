@@ -1,4 +1,4 @@
-// devices.matrix — Capture devices (screen/webcam/microphone) per OS,
+// devices.mt — Capture devices (screen/webcam/microphone) per OS,
 // device enumeration and the ffplay wrapper.
 
 import "core" as core;
