@@ -54,6 +54,7 @@ public fn set_tags(in_path: string, out_path: string, tags: map) {
 
 /// Remove all metadata (including encoder markers).
 public fn strip_metadata(in_path: string, out_path: string, opts: map) {
+    let _ = opts;
     if not file_exists(in_path) {
         return err("input file not found: " + in_path);
     }

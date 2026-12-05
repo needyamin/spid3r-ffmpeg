@@ -614,6 +614,7 @@ fn cmd_simple_effect(as_json: bool, pos: list, name: string) -> int {
 }
 
 fn cmd_valued_effect(as_json: bool, pos: list, opts: map, name: string) -> int {
+    let _ = opts;
     if not need(pos, 1, as_json, "<input>", "sffmpeg " + name + " <in> <out> <value>") {
         return 2;
     }

@@ -22,7 +22,7 @@ import "meta" as meta;
 import "batch" as batch;
 import "builder" as builder;
 
-public const VERSION: string = "0.1.0";
+public const VERSION: string = "0.1.1";
 
 // ---------------------------------------------------------------------------
 // engine & discovery (core)
