@@ -21,8 +21,9 @@ import "subs" as subs;
 import "meta" as meta;
 import "batch" as batch;
 import "builder" as builder;
+import "media" as media;
 
-public const VERSION: string = "0.1.1";
+public const VERSION: string = "0.2.0";
 
 // ---------------------------------------------------------------------------
 // engine & discovery (core)
@@ -799,4 +800,56 @@ public fn run_jobs(jobs: list, opts: map) {
 
 public fn batch_summary_line(s: map) -> string {
     return batch.summary_line(s);
+}
+
+// ---------------------------------------------------------------------------
+// high-level Media API (re-exported from media.mt; also: import "ffmpeg/media" as media)
+// ---------------------------------------------------------------------------
+
+public fn media_probe(path: string) {
+    return media.probe(path);
+}
+
+public fn muxer() {
+    return media.muxer();
+}
+
+public fn mux(video_path: string, audio_path: string, out_path: string, opts = null) {
+    return media.mux(video_path, audio_path, out_path, opts);
+}
+
+public fn media_open(input_path: string) {
+    return media.open(input_path);
+}
+
+public fn encoder(input_path: string) {
+    return media.encoder(input_path);
+}
+
+public fn encode(in_path: string, out_path: string, opts = null) {
+    return media.encode(in_path, out_path, opts);
+}
+
+public fn encode_audio(in_path: string, out_path: string, opts = null) {
+    return media.encode_audio(in_path, out_path, opts);
+}
+
+public fn encode_video(in_path: string, out_path: string, opts = null) {
+    return media.encode_video(in_path, out_path, opts);
+}
+
+public fn cancel_token() {
+    return media.cancel_token();
+}
+
+public fn supported_video_codecs() -> list {
+    return media.supported_video_codecs();
+}
+
+public fn supported_audio_codecs() -> list {
+    return media.supported_audio_codecs();
+}
+
+public fn supported_containers() -> list {
+    return media.supported_containers();
 }
